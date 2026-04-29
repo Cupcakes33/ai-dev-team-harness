@@ -1,0 +1,15 @@
+# === AI 개발팀 하네스 ===
+.team-state/current-feature
+.team-state/session-snapshot.md
+.team-state/allow-config-edit
+.team-state/inbox/
+.team-state/archive/
+.claude/settings.local.json
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+
+# === macOS ===
+.DS_Store
